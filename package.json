@@ -5,9 +5,15 @@
   "workspaces": [
     "client"
   ],
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node"
+  },
   "scripts": {
     "dev": "npm run dev --workspace client",
     "build": "npm run build --workspace client",
     "preview": "npm run preview --workspace client"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
   }
 }
